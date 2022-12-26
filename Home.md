@@ -3,7 +3,10 @@ Welcome to the Active-Recall-Questions wiki!
 * What is JAR
 * What is JPA
 * What is Hibernate
-- Notion Java Interview Questions 
+* Exceptions
+* 
+- Source: 
+- Notes: Notion Java Interview Questions 
 
 
 # Lombok
@@ -11,6 +14,10 @@ Welcome to the Active-Recall-Questions wiki!
 * why do we need getter and setter methods in java
 * 
 - Notion Lombok
+
+# Spring Boot
+* @ConfigurationProperties
+
 
 # Options
 * Tell me about Vega
